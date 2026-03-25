@@ -1,0 +1,15 @@
+[project]
+name = "assign-3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = [
+    "nbformat>=5.9.0",
+    "markdown>=3.5.0",
+    "beautifulsoup4>=4.12.0",
+    "reportlab>=4.0.0",
+    "pygments>=2.16.0",
+    "pillow>=10.0.0",
+    "click>=8.1.0",
+]
